@@ -2,7 +2,7 @@
 // checked against enc/check.bin, then handed to the service worker (sw.js), which decrypts everything under app/.
 // The key is stored as raw bytes (not a CryptoKey: iOS cannot always read stored CryptoKeys in a service worker)
 // and also posted to the worker directly. A loop guard stops and explains instead of bouncing forever.
-const SALT = 'ef03cff097a53c2b0b62fea890c27e2f', ITER = 600000, VERSION = '9804a6372551'
+const SALT = 'ef03cff097a53c2b0b62fea890c27e2f', ITER = 600000, VERSION = '12ebcf635301'
 const BASE = '/defense/'
 const $ = (id) => document.getElementById(id)
 const say = (t) => { $('msg').textContent = t }
