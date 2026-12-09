@@ -1,6 +1,6 @@
 // Unlocks the encrypted deck: key from the QR link (#k=...) or a typed access code (PBKDF2),
 // checked against enc/check.bin, handed to the service worker (sw.js), which decrypts everything under app/.
-const SALT = 'ef03cff097a53c2b0b62fea890c27e2f', ITER = 600000, VERSION = '6d8fdf0f910f'
+const SALT = 'ef03cff097a53c2b0b62fea890c27e2f', ITER = 600000, VERSION = '55759273a187'
 const BASE = '/defense/'
 const $ = (id) => document.getElementById(id)
 const say = (t) => { $('msg').textContent = t }
