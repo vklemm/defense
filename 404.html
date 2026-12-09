@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Talk companion</title>
+<style>
+  html, body { margin: 0; height: 100%; font: 16px/1.5 -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; background: #fff; color: #111; }
+  main { max-width: 360px; margin: 0 auto; padding: 18vh 24px 24px; }
+  h1 { font-size: 22px; font-weight: 600; margin: 0 0 6px; }
+  p { color: #555; margin: 0 0 18px; }
+  form { display: none; gap: 8px; }
+  form.on { display: flex; }
+  input { flex: 1; font: inherit; padding: 10px 12px; border: 1px solid #ccc; border-radius: 10px; min-width: 0; }
+  button { font: 600 16px/1 inherit; padding: 10px 16px; border: 0; border-radius: 10px; background: #111; color: #fff; }
+  .err { color: #c0392b; min-height: 1.5em; margin-top: 10px; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Talk companion</h1>
+  <p id="msg">Opening…</p>
+  <form id="f"><input id="pw" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="access code"><button>Open</button></form>
+  <div class="err" id="err"></div>
+</main>
+<script type="module" src="/defense/loader.js?v=61608fdad1f7"></script>
+</body>
+</html>
